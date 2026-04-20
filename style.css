@@ -1,0 +1,14 @@
+body {
+    background-color: #E6E6E6;
+
+}
+.card {
+    background-color: #66b49a;
+    width: 400px;
+    padding: 20px;
+    margin: 50px 0 0 20px;
+    border-radius: 15px;
+    text-align: center;
+   
+
+}
